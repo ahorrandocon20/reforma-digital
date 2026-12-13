@@ -2,6 +2,10 @@
 	path = clis/renfe/upstream
 	url = https://github.com/luisgonzaleznf/renfe-cli.git
 	branch = main
+[submodule "clis/vodafone/upstream"]
+	path = clis/vodafone/upstream
+	url = https://github.com/luisgonzaleznf/vodafone-cli.git
+	branch = main
 [submodule "clis/alsa/upstream"]
 	path = clis/alsa/upstream
 	url = https://github.com/ahorrandocon20/alsa-cli.git
